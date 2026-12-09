@@ -1,12 +1,14 @@
 {
-  "name": "stepanov-practice-6",
+  "name": "stepanov-practice-9",
   "private": true,
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
     "express": "^5.1.0",
-    "pug": "^3.0.3",
-    "joi": "^17.13.3"
+    "mongoose": "^8.9.0",
+    "bcryptjs": "^3.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.4.0"
   }
 }
